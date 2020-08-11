@@ -45,4 +45,4 @@
 | 순서 | 누가 | 무엇을 |
 |:---:|:----:|-------|
 |1|Client(Host)|socket.emit("finishProject", "랜덤 프로젝트 코드")를 서버에 보낸다.|
-|2|Client(Member)|socekt.on("memberFinishProject")를 신호로 받아 프로젝트를 종료한다.|
+|2|Client(Member)|socket.on("memberFinishProject")를 신호로 받아 프로젝트를 종료한다.|
