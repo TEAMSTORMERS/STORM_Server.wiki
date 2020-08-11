@@ -46,7 +46,7 @@
 |----|---|------------|
 |[최종 프로젝트 정보 조회](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BGET%5D-%EC%B5%9C%EC%A2%85-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)|/project/finalInfo/:project_idx|GET|
 |[스크랩한 카드 조회](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BGET%5D-%EC%8A%A4%ED%81%AC%EB%9E%A9%ED%95%9C-%EC%B9%B4%EB%93%9C-%EC%A1%B0%ED%9A%8C)|/project/finalScarpList/:user_idx/:project_idx|GET|
-|[라운드 별 정보 조회](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BGET%5D-%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%B3%84-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)|round/roundFinalInfo/:project_idx|GET|
+|[라운드 별 정보 조회](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BGET%5D-%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%B3%84-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)|/round/roundFinalInfo/:project_idx|GET|
 
 ## </br>
 
