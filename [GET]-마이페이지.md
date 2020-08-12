@@ -53,13 +53,15 @@
 {
     "status": 200,
     "success": true,
-    "message": "프로젝트 참여 성공",
+    "message": "프로필 조회 성공",
     "data": {
-        "project_idx": 1
+        "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/1596444105583.jpg",
+        "user_name": "아요"
     }
 }
 ```
-- project_idx: 프로젝트 인덱스
+- user_img: 프로필 이미지
+- user_name : 닉네임
 
 **ㅤ**
 
@@ -67,17 +69,7 @@
 
 <b> < Fail >
 
-1. 프로젝트가 진행중인 경우
-
-```javascript
-{
-  "status": 202,
-  "success": false,
-  "message": "이미 프로젝트가 진행중입니다."
-}
-```
-
-2. 데이터 누락
+1. 데이터 누락
 
 ```javascript
 {
@@ -87,7 +79,17 @@
 }
 ```
 
-3. 잘못된 프로젝트 코드 입력
+2. 없는 user_idx
+
+```javascript
+{
+    "status": 400,
+    "success": false,
+    "message": "존재하지 않는 회원입니다."
+}
+```
+
+3. DB 오류
 
 ```javascript
 {
