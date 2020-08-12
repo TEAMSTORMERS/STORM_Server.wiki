@@ -1,6 +1,7 @@
 * <b>[:zap:STORM_Server:zap:](https://github.com/TEAMSTORMERS/STORM_Server/wiki)
 
 * <b>유저(작업중)
+  * [마이페이지](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BGET%5D-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80)
 
 * <b>Main 뷰
   * [참여한 프로젝트 조회](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BGET%5D-%EC%B0%B8%EC%97%AC%ED%95%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
