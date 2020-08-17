@@ -37,17 +37,20 @@
     "data": [
         {
             "user_name": "test1",
-            "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/456998741365.png"
+            "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/15965538.JPEG",
+            "user_host_flag": 1
         },
         {
             "user_name": "test2",
-            "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/6986324741554.png"
+            "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/1596538.JPEG",
+            "user_host_flag": 0
         }
     ]
 }
 ```
 - user_name: 라운드 참여자의 이름
 - user_img: 라운드 참여자의 프로필 이미지
+- user_host_flag : 해당 유저가 호스트인지 여부 (호스트면 1 / 멤버면 0)
 
 <br>
 
@@ -63,7 +66,17 @@
 }
 ```
 
-2. 서버 에러
+2. DB 오류
+
+```javascript
+{
+  "status": 600,
+  "success": false,
+  "message": "DB 오류"
+}
+```
+
+3. 서버 에러
 
 ```javascript
 {
