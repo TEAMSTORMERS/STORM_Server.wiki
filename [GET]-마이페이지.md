@@ -55,13 +55,15 @@
     "success": true,
     "message": "프로필 조회 성공",
     "data": {
-        "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/1596444105583.jpg",
-        "user_name": "아요"
+        "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/15972.PNG",
+        "user_name": "이름",
+        "user_img_flag": 1
     }
 }
 ```
 - user_img: 프로필 이미지
 - user_name : 닉네임
+- user_img_flag : 이미지 형태 구분을 위한 flag
 
 **ㅤ**
 
