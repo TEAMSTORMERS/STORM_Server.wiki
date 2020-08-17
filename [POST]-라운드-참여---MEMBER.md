@@ -1,16 +1,16 @@
-## [POST] 라운드 참여
+## [POST] 라운드 참여 - MEMBER
 
 <br>
 <br>
 
-![라운드참여자목록](https://user-images.githubusercontent.com/55133871/87724608-b6bddd80-c7f6-11ea-89e6-40b12a4a79bd.png)
+![nextRound](https://user-images.githubusercontent.com/55133871/90428975-c8e5b100-e0ff-11ea-8e3c-e1dae963c722.png)
 
 <br>
 <br>
 
 | Method | URL             | 기능                |
 | :------: | :-----------------------: | :------------------------------: | 
-|  POST  | round/enter | 라운드에 참여할 경우 라운드 참여자 목록에 추가 |
+|  POST  | round/enter | (2라운드 이상 진행 시) 다음 라운드 참여자 목록에 추가 |
 
 <br>
 <br>
@@ -33,12 +33,12 @@
 ```
 {
   "user_idx": INT,
-  "round_idx": INT
+  "project_idx": INT
 }
 ```
 - 데이터 타입을 적어두었습니다. 상황에 따라 맞는 값을 보내주시면 됩니다.
 - user_idx : 사용자 인덱스
-- round_idx : 라운드 인덱스
+- project_idx : 라운드 인덱스
 
 <br>
 <br>
@@ -51,9 +51,13 @@
 {
     "status": 200,
     "success": true,
-    "message": "라운드 참여자 목록 추가 성공"
+    "message": "라운드 참여자 목록 추가 성공",
+    "data": {
+        "round_idx": 360
+    }
 }
 ```
+- round_idx : 라운드 인덱스
 
 <br>
 
@@ -70,7 +74,17 @@
 }
 ```
 
-2. 서버 에러
+2. DB 오류
+
+```javascript
+{
+  "status": 600,
+  "success": false,
+  "message": "DB 오류"
+}
+```
+
+3. 서버 에러
 
 ```javascript
 {
