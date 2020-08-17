@@ -10,7 +10,7 @@
 
 | Method |       URL       | 기능 |
 | :----: | :--------------: | :--: |
-|  GET   | round/info/:project_idx | HOST가 설정한 라운드 정보를 받아오기 |
+|  GET   | round/info/:round_idx | HOST가 설정한 라운드 정보를 받아오기 |
 
 
 <br>
@@ -23,7 +23,7 @@
 
 | key          | 설명                 | 타입 | 비고     |
 | ------------ | -------------------- | ---- | -------- |
-| :project_idx | 해당 프로젝트 인덱스 | INT  | NOT NULL |
+| :round_idx | 해당 라운드 인덱스 | INT  | NOT NULL |
 
 
 <br>
@@ -40,14 +40,12 @@
     "success": true,
     "message": "라운드 정보 출력 성공",
     "data": {
-        "round_idx": 1,
         "round_number": 1,
-        "round_purpose": "라운드 목표는 필수로 작성해야 합니다.",
+        "round_purpose": "1라운드",
         "round_time": 10
     }
 }
 ```
-* round_idx : 라운드 인덱스
 * round_number : 현재 몇 라운드인지
 * round_purpose : 라운드 목표
 * round_time : 라운드 소요 시간
@@ -66,7 +64,17 @@
 }
 ```
 
-2. 서버 에러
+2. DB 오류
+
+```javascript
+{
+  "status": 600,
+  "success": false,
+  "message": "DB 오류"
+}
+```
+
+3. 서버 에러
 
 ```javascript
 {
