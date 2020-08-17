@@ -84,11 +84,13 @@
 ```
 
 2. 로그인 실패
+```javascript
 {
     "status": 600,
     "success": false,
     "message": "비밀번호가 맞지 않습니다."
 }
+```
 
 3. DB 오류
 
