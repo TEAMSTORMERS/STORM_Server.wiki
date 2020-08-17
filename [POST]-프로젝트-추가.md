@@ -65,7 +65,7 @@
     "success": true,
     "message": "프로젝트 생성 성공",
     "data": {
-        "project_code": "r2ko7ifogc",
+        "project_code": "4D3N7W",
         "project_idx": 1
     }
 }
@@ -87,7 +87,18 @@
 }
 ```
 
-2. 서버 에러
+2. DB 오류
+
+```javascript
+{
+  "status": 600,
+  "success": false,
+  "message": "DB 오류"
+}
+```
+
+
+3. 서버 에러
 
 ```javascript
 {
