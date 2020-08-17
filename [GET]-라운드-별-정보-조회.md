@@ -10,7 +10,7 @@
 
 | Method | URL             | 기능                |
 | :------: | :-----------------------: | :------------------------------: | 
-| GET    | round/roundFinalInfo/:project_idx | 해당 프로젝트의 라운드 정보들 출력 |
+| GET    | round/roundFinalInfo/:user_idx/:project_idx | 해당 프로젝트의 라운드 정보들 출력 |
 
 <br>
 <br>
@@ -19,6 +19,7 @@
 
 | key          | 설명                 | 타입 | 비고     |
 | ------------ | -------------------- | ---- | -------- |
+| :user_idx | 유저 인덱스 | INT  | NOT NULL |
 | :project_idx | 해당 프로젝트 인덱스 | INT  | NOT NULL |
 
 <br>
@@ -53,18 +54,14 @@
             ]
         },
         {
-            "round_idx": 1,
+            "round_idx": 2,
             "round_number": 2,
             "round_purpose": "2라운드 목표",
-            "round_time": 10,
+            "round_time": 5,
             "round_participant": [
                 {
                     "user_name": "test1",
                     "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/7854158652.png"
-                },
-                {
-                    "user_name": "test2",
-                    "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/487653425895.png"
                 }
             ]
         }
@@ -95,5 +92,25 @@
     "status": 400,
     "success": false,
     "message": "최종 정리 뷰 라운드 별 모든 정보 받아오기 실패했습니다."
+}
+```
+
+2. DB 오류
+
+```javascript
+{
+  "status": 600,
+  "success": false,
+  "message": "DB 오류"
+}
+```
+
+3. 서버 에러
+
+```javascript
+{
+  "status": 500,
+  "success": false,
+  "message": "서버 에러"
 }
 ```
