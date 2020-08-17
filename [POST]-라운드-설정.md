@@ -31,15 +31,16 @@
 
 ```
 {
-   "project_idx" : INT,
-   "round_purpose": STRING,
-   "round_time": INT
+    "user_idx" : INT,
+    "project_idx" : INT,
+    "round_purpose" : STRING,
+    "round_time" : INT
 }
 ```
-
+- user_idx : 호스트의 user_idx
 - project_idx : 프로젝트 인덱스
-- project_purpose : 라운드 목표
-- project_time : 라운드 소요 시간
+- round_purpose : 라운드 목표
+- round_time : 라운드 소요 시간
 
 <br>
 <br>
@@ -74,7 +75,17 @@
 }
 ```
 
-2. 서버 에러
+2. DB 오류
+
+```javascript
+{
+  "status": 600,
+  "success": false,
+  "message": "DB 오류"
+}
+```
+
+3. 서버 에러
 
 ```javascript
 {
