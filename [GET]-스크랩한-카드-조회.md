@@ -3,7 +3,7 @@
 <br>
 <br>
 
-![스크랩모아보기](https://user-images.githubusercontent.com/55133871/87727071-377ed880-c7fb-11ea-87fd-aba5b5bca013.png)
+![scrapView](https://user-images.githubusercontent.com/55133871/90430287-25e26680-e102-11ea-8df8-f6ea146a9eb4.png)
 
 
 <br>
@@ -43,18 +43,24 @@
     "success": true,
     "message": "최종 정리 뷰 라운드 별 모든 정보 받아오기 성공.",
     "data": {
-        "project_name": "테스트 프로젝트",
+        "project_name": "프로젝트 이름",
         "scrap_count": 2,
         "card_item": [
             {
-                "card_idx": 24,
-                "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/4651329876525.png",
-                "card_txt": ""
+                "round_number": 1,
+                "round_purpose": "1",
+                "round_time": 1,
+                "card_idx": 1,
+                "card_img": "1",
+                "card_txt": "1"
             },
             {
-                "card_idx": 37,
-                "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/3654689784515.png",
-                "card_txt": ""
+                "round_number": 2,
+                "round_purpose": "2라운드",
+                "round_time": 10,
+                "card_idx": 472,
+                "card_img": null,
+                "card_txt": "?"
             }
         ]
     }
@@ -63,6 +69,9 @@
 + project_name: 프로젝트 제목
 + scrap_count: 해당 프로젝트에서 스크랩한 카드 수
 + card_item: 스크랩한 카드 리스트
++ round_number : 해당 카드가 생성된 라운드가 몇 라운드인지
++ round_purpose : 해당 카드가 생성된 라운드의 목표
++ round_time : 해당 라운드의 소요 시간
 + card_idx: 카드 인덱스
 + card_img: 카드 이미지
 + card_txt: 카드 텍스트
@@ -79,5 +88,25 @@
     "status": 400,
     "success": false,
     "message": "필요한 값이 없습니다."
+}
+```
+
+2. DB 오류
+
+```javascript
+{
+  "status": 600,
+  "success": false,
+  "message": "DB 오류"
+}
+```
+
+3. 서버 에러
+
+```javascript
+{
+  "status": 500,
+  "success": false,
+  "message": "서버 에러"
 }
 ```
