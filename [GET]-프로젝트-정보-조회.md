@@ -50,7 +50,7 @@
     "data": {
         "project_name": "프로젝트1",
         "project_comment": "한 마디는 비워둘 수 있습니다.",
-        "project_code": "d7bfp2gxpi"
+        "project_code": "4D3N7W"
     }
 }
 ```
@@ -72,7 +72,18 @@
 }
 ```
 
-2. 서버 에러
+2. DB 오류
+
+```javascript
+{
+  "status": 600,
+  "success": false,
+  "message": "DB 오류"
+}
+```
+
+
+3. 서버 에러
 
 ```javascript
 {
