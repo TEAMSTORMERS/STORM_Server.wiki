@@ -50,16 +50,22 @@
         "round_time": 10,
         "card_list": [
             {
-                "card_idx": 37,
-                "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/4513468453648.png",
+                "card_idx": 1,
+                "scrap_flag": 1,
+                "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/159705173.png",
                 "card_txt": null,
-                "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/653125648532564.png"
+                "user_idx": 1,
+                "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/15965583.jpg",
+                "memo_content": "메모 내용 쏼라"
             },
             {
-                "card_idx": 38,
-                "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/123456789123456.png",
+                "card_idx": 2,
+                "scrap_flag": 0,
+                "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/15976541.png",
                 "card_txt": null,
-                "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/312456876536465.png"
+                "user_idx": 1,
+                "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/1596445583.jpg",
+                "memo_content": ""
             }
         ]
     }
@@ -71,9 +77,12 @@
 - round_time: 라운드 소요 시간
 - card_list: 라운드 카드 리스트
 - card_idx: 카드 인덱스
+- scrap_flag : 해당 카드를 스크랩한 여부 (스크랩함 1 / 스크랩안함 0)
 - card_img: 카드 이미지
 - card_txt: 카드 텍스트
+- user_idx : 카드를 생성한 유저의 인덱스
 - user_img: 카드를 생성한 유저의 이미지
+- memo_content : 카드에 메모한 내용
 
 <br>ㅤ
 
@@ -87,5 +96,25 @@
     "status": 400,
     "success": false,
     "message": "필요한 값이 없습니다."
+}
+```
+
+2. DB 오류
+
+```javascript
+{
+  "status": 600,
+  "success": false,
+  "message": "DB 오류"
+}
+```
+
+3. 서버 에러
+
+```javascript
+{
+  "status": 500,
+  "success": false,
+  "message": "서버 에러"
 }
 ```
