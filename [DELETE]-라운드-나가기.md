@@ -10,7 +10,7 @@
 
 | Method |             URL          | 기능                                     |
 | ------ | ------------------------ | ---------------------------------------- |
-| DELETE | round/leave/:user_idx/:round_idx | 라운드 대기방에서 나갈 경우 라운드 참여 리스트에서 해당 유저 정보 삭제 |
+| DELETE | round/leave/:user_idx/:project_idx/:round_idx | 프로젝트 참여 후 밖으로 나갈 경우 |
 
 <br>
 <br>
@@ -21,6 +21,7 @@
 | key          | 설명                 | 타입 | 비고     |
 | ------------ | -------------------- | ---- | -------- |
 | :user_idx | 유저 인덱스 | INT  | NOT NULL |
+| :project_idx | 해당 프로젝트 인덱스 | INT  | NOT NULL |
 | :round_idx | 해당 라운드 인덱스 | INT  | NOT NULL |
 
 <br>
@@ -53,5 +54,25 @@
     "status": 400,
     "success": false,
     "message": "필요한 값이 없습니다"
+}
+```
+
+2. DB 오류
+
+```javascript
+{
+  "status": 600,
+  "success": false,
+  "message": "DB 오류"
+}
+```
+
+3. 서버 에러
+
+```javascript
+{
+  "status": 500,
+  "success": false,
+  "message": "서버 에러"
 }
 ```
