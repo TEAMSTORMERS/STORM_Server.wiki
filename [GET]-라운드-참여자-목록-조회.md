@@ -10,7 +10,7 @@
 
 | Method | URL             | 기능                |
 | :----: | :-------------------------: | :--: |
-|  GET   | round/memberList/:round_idx | 현재 라운드 참여자 목록 받아오기 |
+|  GET   | round/memberList/:project_idx/:round_idx | 현재 라운드 참여자 목록 받아오기 |
 
 <br>
 <br>
@@ -20,6 +20,7 @@
 
 | key          | 설명                 | 타입 | 비고     |
 | ------------ | -------------------- | ---- | -------- |
+| :project_idx | 해당 프로젝트 인덱스 | INT  | NOT NULL |
 | :round_idx | 해당 라운드 인덱스 | INT  | NOT NULL |
 
 <br>
