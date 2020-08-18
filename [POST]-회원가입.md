@@ -90,11 +90,13 @@
 ```
 
 2. 이메일 중복
+```javascript
 {
     "status": 600,
     "success": false,
     "message": "이미 사용중인 이메일입니다."
 }
+```
 
 3. DB 오류
 
