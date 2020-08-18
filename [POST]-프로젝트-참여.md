@@ -3,14 +3,14 @@
 <br>
 <br>
 
-![main](https://user-images.githubusercontent.com/55133871/87723932-83c71a00-c7f5-11ea-846d-e3655046456a.png)
+![enterProject](https://user-images.githubusercontent.com/55133871/90498635-86fe4e80-e183-11ea-931c-07b798875f83.png)
 
 <br>
 <br>
 
 | Method |  URL   |                    기능                     |
 | :----: | :-----: | :-----------------------------------------: |
-|  POST  | /project/enter | 프로젝트 참여코드 입력하여 프로젝트 참여하기 |
+|  POST  | /project/enter | 해당 프로젝트에 참여하기 |
 
 
 
