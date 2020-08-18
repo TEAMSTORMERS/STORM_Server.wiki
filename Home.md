@@ -41,6 +41,7 @@
 |[카드 상세 보기](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BGET%5D-%EC%B9%B4%EB%93%9C-%EC%83%81%EC%84%B8-%EB%B3%B4%EA%B8%B0)|/card/memo/:user_idx/:card_idx|GET|
 |[카드 메모 추가](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BPOST%5D-%EC%B9%B4%EB%93%9C-%EB%A9%94%EB%AA%A8-%EC%B6%94%EA%B0%80)|/card/memo|POST|
 |[카드 메모 수정](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BPUT%5D-%EC%B9%B4%EB%93%9C-%EB%A9%94%EB%AA%A8-%EC%88%98%EC%A0%95)|/card/memo|PUT|
+|[프로젝트 종료 - HOST](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BPUT%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A2%85%EB%A3%8C)|/project/finish|PUT|
 
 ## </br>
 
