@@ -1,16 +1,16 @@
-## [POST] 프로젝트 참여
+## [POST] 프로젝트 팝업
 
 <br>
 <br>
 
-![enterProject](https://user-images.githubusercontent.com/55133871/90498635-86fe4e80-e183-11ea-931c-07b798875f83.png)
+![popup](https://user-images.githubusercontent.com/55133871/90500387-c29a1800-e185-11ea-8df7-dc46774a825c.png)
 
 <br>
 <br>
 
 | Method |  URL   |                    기능                     |
 | :----: | :-----: | :-----------------------------------------: |
-|  POST  | /project/enter | 해당 프로젝트에 참여하기 |
+|  POST  | /project/info/:project_code | 해당 프로젝트의 정보를 담은 팝업 띄우기 |
 
 
 
@@ -34,17 +34,11 @@
 
 
 
-### Request Body
+### Request Query
 
-```javascript
-{
-  "user_idx": INT,
-  "project_code": STRING
-}
-```
-* 데이터 타입을 적어두었습니다. 상황에 따라 맞는 값을 보내주시면 됩니다.
-* user_idx : 사용자 인덱스
-* project_code : 프로젝트 참여 코드
+| key       | 설명             | 타입 | 비고     |
+| --------- | ---------------- | ---- | -------- |
+| :project_code | 프로젝트 참여 코드 | STRING  | NOT NULL |
 
 <br>
 <br>
@@ -59,13 +53,17 @@
 {
     "status": 200,
     "success": true,
-    "message": "프로젝트 참여 성공",
+    "message": "프로젝트 정보 출력 성공",
     "data": {
-        "project_idx": 1
+        "project_idx": 1,
+        "project_name": "프로젝트 이름",
+        "project_comment": "프로젝트 한 마디"
     }
 }
 ```
 - project_idx: 프로젝트 인덱스
+- project_name : 프로젝트 이름
+- project_comment : 프로젝트 한 마디
 
 **ㅤ**
 
