@@ -12,7 +12,7 @@
 
 | Method | URL             | 기능                |
 | :------: | :-----------------------: | :------------------------------: | 
-| GET    | round/cardList/:project_idx/:round_idx | 해당 라운드에서 생성된 모든 카드 리스트를 받아온다. |
+| GET    | round/cardList/:project_idx/:round_idx/:user_idx | 해당 라운드에서 생성된 모든 카드 리스트를 받아온다. |
 
 
 <br>
@@ -26,6 +26,7 @@
 | ------------ | --------------- | ---- | -------- |
 | :project_idx | 프로젝트 인덱스 | INT  | NOT NULL |
 | :round_idx   | 라운드 인덱스   | INT  | NOT NULL |
+| :user_idx   | 유저 인덱스   | INT  | NOT NULL |
 
 
 <br>
