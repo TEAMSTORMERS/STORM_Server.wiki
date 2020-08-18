@@ -105,13 +105,23 @@
 
 ```javascript
 {
+  "status": 400,
+  "success": false,
+  "message": "유효하지 않은 코드입니다."
+}
+```
+
+5. DB 오류
+
+```javascript
+{
   "status": 600,
   "success": false,
   "message": "DB 오류"
 }
 ```
 
-5. 서버 에러
+6. 서버 에러
 
 ```javascript
 {
