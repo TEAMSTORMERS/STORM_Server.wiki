@@ -33,7 +33,7 @@
 |[라운드 정보 조회](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BGET%5D-%EB%9D%BC%EC%9A%B4%EB%93%9C-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)|/round/info/:round_idx|GET|
 |[라운드 참여 - MEMBER](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BPOST%5D-%EB%9D%BC%EC%9A%B4%EB%93%9C-%EC%B0%B8%EC%97%AC)|/round/enter|POST|
 |[라운드 나가기](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BDELETE%5D-%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%82%98%EA%B0%80%EA%B8%B0)|/round/leave/:user_idx/:project_idx/:round_idx	|DELETE|
-|[라운드 참여자 목록 조회](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BGET%5D-%EB%9D%BC%EC%9A%B4%EB%93%9C-%EC%B0%B8%EC%97%AC%EC%9E%90-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)|/round/memberList/:round_idx|GET|
+|[라운드 참여자 목록 조회](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BGET%5D-%EB%9D%BC%EC%9A%B4%EB%93%9C-%EC%B0%B8%EC%97%AC%EC%9E%90-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)|/round/memberList/:project_idx/:round_idx|GET|
 |[카드 추가](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BPOST%5D-%EC%B9%B4%EB%93%9C-%EC%B6%94%EA%B0%80)|/card|POST|
 |[라운드 카드 리스트 조회](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BGET%5D-%EB%9D%BC%EC%9A%B4%EB%93%9C-%EC%B9%B4%EB%93%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)|/round/cardList/:project_idx/:round_idx/:user_idx|GET|
 |[카드 스크랩](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BPOST%5D-%EC%B9%B4%EB%93%9C-%EC%8A%A4%ED%81%AC%EB%9E%A9)|/card/scrap|POST|
