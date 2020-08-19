@@ -85,7 +85,7 @@
 
 ```javascript
 {
-  "status": 409,
+  "status": 204,
   "success": false,
   "message": "지금은 호스트가 준비 중입니다."
 }
