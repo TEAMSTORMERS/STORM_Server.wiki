@@ -51,7 +51,7 @@
                 "round_purpose": "1",
                 "round_time": 1,
                 "card_idx": 1,
-                "card_img": "1",
+                "card_img": null,
                 "card_txt": "1"
             },
             {
