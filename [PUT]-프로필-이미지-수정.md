@@ -22,7 +22,7 @@
 {
    "user_idx": INT,
    "user_img": FILE,
-   "user_img_flag": BOOLEAN
+   "user_img_flag": INT
 }
 ```
 * 데이터 타입을 적어두었습니다. 상황에 따라 맞는 값을 보내주시면 됩니다.
