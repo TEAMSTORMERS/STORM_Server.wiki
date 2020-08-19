@@ -42,7 +42,7 @@
   "user_name": STRING,
   "user_email": STRING,
   "user_password": STRING,
-  "user_img_flag": BOOLEAN
+  "user_img_flag": INT
 }
 ```
 
