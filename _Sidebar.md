@@ -3,6 +3,7 @@
 * <b>유저 관련 뷰
   * [회원가입](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BPOST%5D-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
   * [로그인](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BPOST%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
+  * [비밀번호 확인](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BPOST%5D-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%ED%99%95%EC%9D%B8)
   * [회원탈퇴](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BPOST%5D-%ED%9A%8C%EC%9B%90%ED%83%88%ED%87%B4)
   * [마이페이지 조회](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BGET%5D-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80)
   * [프로필 이미지 수정](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BPUT%5D-%ED%94%84%EB%A1%9C%ED%95%84-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%88%98%EC%A0%95)
