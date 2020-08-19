@@ -10,7 +10,7 @@
 
 | Method |  URL   |                    기능                     |
 | :----: | :-----: | :-----------------------------------------: |
-|  POST  | /project/info/:project_code | 해당 프로젝트의 정보를 담은 팝업 띄우기 |
+|  GET  | /project/info/:project_code | 해당 프로젝트의 정보를 담은 팝업 띄우기 |
 
 
 
