@@ -37,13 +37,15 @@
     "message": "라운드 참여자 목록 출력 성공",
     "data": [
         {
-            "user_name": "test1",
-            "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/15965538.JPEG",
+            "user_idx": 5,
+            "user_name": "김성규",
+            "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/159864724.JPEG",
             "user_host_flag": 1
         },
         {
-            "user_name": "test2",
-            "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/1596538.JPEG",
+            "user_idx": 1,
+            "user_name": "아요",
+            "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/1597859.JPEG",
             "user_host_flag": 0
         }
     ]
