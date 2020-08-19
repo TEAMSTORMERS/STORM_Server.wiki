@@ -17,7 +17,7 @@
 * <b>프로젝트 진행
   * [프로젝트 추가](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BPOST%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B6%94%EA%B0%80)
   * [프로젝트 정보 조회](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BGET%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
-  * [프로젝트 상태 변경 - HOST](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BPUT%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%83%81%ED%83%9C-%EB%B3%80%EA%B2%BD)
+  * [프로젝트 상태 변경](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BPUT%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%83%81%ED%83%9C-%EB%B3%80%EA%B2%BD)
   * [라운드 카운트 조회](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BGET%5D-%EB%9D%BC%EC%9A%B4%EB%93%9C-%EC%B9%B4%EC%9A%B4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
   * [라운드 설정](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BPOST%5D-%EB%9D%BC%EC%9A%B4%EB%93%9C-%EC%84%A4%EC%A0%95)
   * [라운드 정보 조회](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BGET%5D-%EB%9D%BC%EC%9A%B4%EB%93%9C-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
