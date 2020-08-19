@@ -59,10 +59,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "프로젝트 참여 성공",
-    "data": {
-        "project_idx": 1
-    }
+    "message": "프로젝트 참여 성공"
 }
 ```
 - project_idx: 프로젝트 인덱스
