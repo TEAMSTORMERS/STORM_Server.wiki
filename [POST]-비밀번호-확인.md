@@ -60,7 +60,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "회원 탈퇴 성공"
+    "message": "비밀번호가 일치합니다."
 }
 ```
 
@@ -86,7 +86,7 @@
 {
     "status": 400,
     "success": false,
-    "message": "비밀번호가 올바르지 않습니다."
+    "message": "비밀번호가 맞지 않습니다."
 }
 ```
 
