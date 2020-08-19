@@ -59,9 +59,11 @@
 {
     "status": 200,
     "success": true,
-    "message": "프로젝트 참여 성공"
+    "message": "프로젝트 참여 성공",
+    "data": 1
 }
 ```
+* data : round_idx
 
 
 **ㅤ**
