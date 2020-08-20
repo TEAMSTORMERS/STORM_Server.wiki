@@ -53,7 +53,7 @@
 
 | 순서 | 누가 | 무엇을 |
 |:---:|:----:|-------|
-|1|Client(Host)|socket.emit("enterNextRound", "랜덤 프로젝트 코드")를 서버에 보낸다.|
+|1|Client(Member)|socket.emit("enterNextRound", "랜덤 프로젝트 코드")를 서버에 보낸다.|
 |2|Client(방의 다른 참여자)|socket.on("roundComplete")로 신호를 받고 라운드 참여자 목록을 리로드한다.|
 
 ## </br>
