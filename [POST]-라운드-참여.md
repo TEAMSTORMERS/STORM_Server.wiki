@@ -52,12 +52,10 @@
     "status": 200,
     "success": true,
     "message": "라운드 참여자 목록 추가 성공",
-    "data": {
-        "round_idx": 360
-    }
+    "data": 360
 }
 ```
-- round_idx : 라운드 인덱스
+- data : 라운드 인덱스
 
 <br>
 
