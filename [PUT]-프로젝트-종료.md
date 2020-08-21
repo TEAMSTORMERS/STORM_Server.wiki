@@ -10,21 +10,17 @@
 
 | Method | URL             | 기능                |
 | :------: | :-----------------------: | :------------------------------: | 
-| PUT    | /project/finish | 프로젝트 종료 시 DB에서 해당 프로젝트의 코드를 삭제한다. |
+| PUT    | /project/finish/:project_idx | 프로젝트 종료 시 DB에서 해당 프로젝트의 코드를 삭제한다. |
 
 <br>
 <br>
 
 
-### Request Body
+### Request Query
 
-```javascript
-{
-  "project_idx": STRING
-}
-```
-* 데이터 타입을 적어두었습니다. 상황에 따라 맞는 값을 보내주시면 됩니다.
-* project_idx : 프로젝트 인덱스
+| key       | 설명             | 타입 | 비고     |
+| --------- | ---------------- | ---- | -------- |
+| :project_idx | 해당 프로젝트의 idx 값 | INT  | NOT NULL |
 
 <br>
 <br>
