@@ -1,6 +1,7 @@
 * <b>[:zap:STORM_Server:zap:](https://github.com/TEAMSTORMERS/STORM_Server/wiki)
 
 * <b>유저 관련 뷰
+  * [이메일 중복 확인](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BPOST%5D-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%A4%91%EB%B3%B5-%ED%99%95%EC%9D%B8)
   * [회원가입](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BPOST%5D-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
   * [로그인](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BPOST%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
   * [비밀번호 확인](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BPOST%5D-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%ED%99%95%EC%9D%B8)
