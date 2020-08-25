@@ -51,7 +51,7 @@
 * user_name : 유저의 닉네임
 * user_email : 유저의 이메일
 * user_password : 유저의 비밀번호
-* user_img_flag : 마이페이지 조회 시 이미지 형태에 따라 뷰를 구분하기 위해 받는 flag. (이미지 설정은 1 / 기본 이미지는 0)
+* user_img_flag : 마이페이지 조회 시 이미지 형태에 따라 뷰를 구분하기 위해 받는 flag
 
 
 <br>
